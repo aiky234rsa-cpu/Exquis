@@ -1,0 +1,33 @@
+.navbar {
+    background: rgba(200, 200, 200, 0.6);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+.link {
+    text-decoration: none;
+    color: rgb(44, 44, 44);
+    transition: color 0.2s ease;
+}
+
+.link:hover {
+    cursor: pointer;
+    color: white;
+}
+
+.bi {
+    color: rgb(44, 44, 44);
+    transition: color 0.2s ease;
+}
+
+.bi:hover {
+    cursor: pointer;
+    color: white !important;
+}
+
+@media (max-width: 991px) {
+    .navbar-nav {
+        position: static !important;
+        transform: none !important;
+    }
+}

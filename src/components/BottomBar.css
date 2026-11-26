@@ -1,0 +1,33 @@
+.bg-clr-beige {
+    background-color: beige;
+}
+
+.small-hr {
+    width: 25% !important;
+}
+
+.container hr {
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(44, 44, 44);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    cursor: pointer;
+    color: black;
+}
+
+.bi {
+    text-decoration: none;
+    color: rgb(44, 44, 44);
+    transition: color 0.3s ease;
+}
+
+.bi:hover {
+    cursor: pointer;
+    color: black;
+}

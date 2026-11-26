@@ -1,0 +1,50 @@
+.nos-chefs {
+    min-height: 30vh;
+    background-color: rgb(219, 255, 243);
+}
+
+.rgb-darkblue {
+    color: darkcyan;
+}
+
+.bg-darkblue {
+    background-color: rgb(219, 255, 243);
+}
+
+.full-height {
+    height: 100vh;
+}
+
+.full-height-min {
+    min-height: 100vh;
+}
+
+.full-height .container-fluid {
+    height: 100%;
+    padding: 0;
+}
+
+.f-row {
+    height: 100%;
+    margin: 0;
+}
+
+.img-container-one {
+    height: 100%;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chef-img {
+    display: block;
+    height: 100vh;
+    width: auto;
+    max-width: none;
+}
+
+hr {
+    width: 40%;
+}

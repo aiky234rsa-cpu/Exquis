@@ -1,0 +1,16 @@
+.menu {
+    min-height: 50vh;
+    background-color: rgb(219, 255, 243);
+}
+
+.menu-rest {
+    background-color: rgb(243, 243, 243);
+}
+
+.rgb-darkblue {
+    color: darkcyan;
+}
+
+.half-width {
+    width: 50%;
+}

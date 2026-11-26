@@ -1,0 +1,111 @@
+.showcase-logo {
+    max-width: 100%;
+    height: auto;
+}
+
+.showcase {
+    height: 100vh;
+    background-image: url("../assets/images/showcase.jpg");
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.bg-clr-beige {
+    background-color: beige;
+}
+
+.full-height {
+    min-height: 100vh;
+}
+
+.normal-button {
+    border: 1px solid grey;
+    background-color: hsl(60, 56%, 85%);
+    color: black;
+    min-height: 40px;
+    width: 200px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.normal-button:hover {
+    color: white;
+    background-color: grey;
+}
+
+hr {
+    width: 40%;
+}
+
+.image-square {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.image-square img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hover-image {
+    transition: transform 0.3s ease;
+}
+
+.hover-image:hover {
+    transform: translateY(-10px);
+}
+
+/* Mobile / tablet: single column, image on top with a fixed ratio */
+.split-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
+    overflow: hidden; /* prevents any sideways scrolling from this section */
+}
+
+.split-image {
+    order: -1; /* image always above the text on small screens */
+    position: relative;
+    aspect-ratio: 4 / 3; /* both photos get the same size, whatever their resolution */
+    overflow: hidden;
+    min-width: 0;
+}
+
+.split-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.split-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    min-width: 0;
+}
+
+/* Desktop: two equal columns, image fills the full section height */
+@media (min-width: 768px) {
+    .split-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+    }
+
+    .split-image {
+        order: 0; /* back to the natural DOM order (alternating left/right) */
+        aspect-ratio: auto;
+    }
+
+    .split-text {
+        padding: 3rem;
+    }
+}

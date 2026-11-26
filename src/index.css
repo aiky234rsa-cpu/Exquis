@@ -1,0 +1,19 @@
+@font-face {
+    font-family: "Quattrocento";
+    src: url("./assets/fonts/Quattrocento-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Alice";
+    src: url("./assets/fonts/Alice-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+body {
+    font-family: "Alice", sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Quattrocento", sans-serif !important;
+}
