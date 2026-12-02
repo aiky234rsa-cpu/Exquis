@@ -25,7 +25,7 @@ function About() {
                         </div>
                         <div className="col-md-6 p-5 d-flex justify-content-center align-items-center">
                             <div className="text-center">
-                                <h1>John Pork</h1>
+                                <h1>John Poirreau</h1>
                                 <hr className="mx-auto my-4" />
                                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque, accusamus laudantium deserunt vel quo numquam repellat aliquid velit impedit eligendi quos possimus illo laborum consequatur aperiam deleniti facilis unde sunt dolores magnam aspernatur expedita. Nam ipsum suscipit facilis consectetur minima!</p>
                             </div>
@@ -43,7 +43,7 @@ function About() {
                     <div className="row f-row">
                         <div className="col-md-6 p-5 d-flex justify-content-center align-items-center">
                             <div className="text-center">
-                                <h1>Jak Pork</h1>
+                                <h1>Jak Poirreau</h1>
                                 <hr className="mx-auto my-4" />
                                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque, accusamus laudantium deserunt vel quo numquam repellat aliquid velit impedit eligendi quos possimus illo laborum consequatur aperiam deleniti facilis unde sunt dolores magnam aspernatur expedita. Nam ipsum suscipit facilis consectetur minima!</p>
                             </div>
